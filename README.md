@@ -64,12 +64,19 @@ Le fichier résultant peut être téléchargé.
 
 Climate-Tweet-Classifier-Streamlit
 │
+
 ├── app.py
+
 ├── analyse_tweet.ipynb
+
 ├── model_nb_tfidf.joblib
+
 ├── model_svm_tfidf.joblib
+
 ├── twitter_sentiment_data.csv
+
 ├── requirements.txt
+
 └── README.md
 
 
@@ -77,21 +84,20 @@ Climate-Tweet-Classifier-Streamlit
 
 # ⚙️ Installation locale
 
-Cloner le projet :
+### Cloner le projet :
 
-```bash
 git clone https://github.com/YOUR_USERNAME/Climate-Tweet-Classifier-Streamlit.git
 cd Climate-Tweet-Classifier-Streamlit
 
-Installer les dépendances :
+### Installer les dépendances :
 
 pip install -r requirements.txt
 
-Lancer l'application :
+### Lancer l'application :
 
 streamlit run app.py
 
-🛠 Technologies utilisées
+# 🛠 Technologies utilisées
 
 Python
 
@@ -107,7 +113,9 @@ Naive Bayes
 
 Support Vector Machines
 
-📈 Dataset
+---
+
+# 📈 Dataset
 
 Dataset de tweets annotés concernant les opinions sur le changement climatique.
 
