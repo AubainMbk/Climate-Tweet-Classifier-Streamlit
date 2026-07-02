@@ -86,7 +86,7 @@ Climate-Tweet-Classifier-Streamlit
 
 ### Cloner le projet :
 
-git clone https://github.com/YOUR_USERNAME/Climate-Tweet-Classifier-Streamlit.git
+git clone https://github.com/AubainMbk/Climate-Tweet-Classifier-Streamlit.git
 cd Climate-Tweet-Classifier-Streamlit
 
 ### Installer les dépendances :
@@ -120,4 +120,3 @@ Support Vector Machines
 Dataset de tweets annotés concernant les opinions sur le changement climatique.
 
 Chaque tweet est classé selon son attitude face au changement climatique.
-
